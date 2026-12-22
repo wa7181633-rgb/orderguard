@@ -1,0 +1,8 @@
+fastapi>=0.115.0
+uvicorn>=0.32.0
+pydantic>=2.9.0
+pytest>=8.3.0
+httpx>=0.27.0
+# Optional Future AGI Cloud Tracing & Evals (install in dedicated venv per Future AGI docs):
+# fi-instrumentation-otel
+# agent-learning-kit==0.3.8

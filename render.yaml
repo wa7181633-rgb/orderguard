@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: orderguard-future-agi-hacks
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python evals/run_evals.py
+    startCommand: uvicorn orderguard.app:app --host 0.0.0.0 --port $PORT
+    plan: free
+    envVars:
+      - key: FI_PROJECT_NAME
+        value: orderguard-future-agi-hacks
+      - key: LLM_PROVIDER
+        value: local
